@@ -1,0 +1,9 @@
+---
+layout: default_layout
+title: Photos
+---
+<ul>
+{%- for photo in collections.photos -%}
+  <li>{{ photo }}</li>
+{%- endfor -%}
+</ul>

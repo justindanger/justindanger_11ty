@@ -1,0 +1,15 @@
+Image handling:
+
+    Directory structure:
+        photos/
+            album 1 name/
+            album 2 name/
+            album 3 name/
+    
+    1. Iterate through the photos directory and create a page with the title of each album directory as the heading.
+    2. Iterate through the album directory and automatically add img tags to the designated spot on the page template
+        as an unordered list.
+    3. Eleventy image plugin handles turning each image into a srcset with multiple image formats and sizes
+    4. Create a photography page that automatically gets updated with the latest photo album pages and features the
+        newest album at the top as a larger thumbnail
+        
