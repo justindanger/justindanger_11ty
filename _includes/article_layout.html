@@ -11,6 +11,12 @@
     </header>
     <main>
         {{ content }}
+<section class="photos">
+    {% for image in collections.article_images %}
+        <figure><img src="{{image}}" alt=""></figure>
+    {% endfor %}
+</section>
+
     </main>
 </body>
 </html>
